@@ -20,7 +20,7 @@ Most open-source AI agent demos solve generic problems — chat with a PDF, buil
 Almost none touch the messy, high-stakes work of **bringing silicon to production**: validation
 coverage, datasheet specs, tape-out readiness, defect triage.
 
-I spent 14 years in semiconductor product management (post-silicon validation, tape-out →
+I have spent ~14 years in semiconductors, from product engineering to program management (post-silicon validation, tape-out →
 production on mixed-signal/analog ICs). This repo is what happens when that domain knowledge
 meets modern AI agents — each example is a **real workflow**, framed by someone who's actually
 shipped chips, and built to run from a clean clone.
@@ -62,8 +62,8 @@ cd ai-agents-for-semiconductor/post-silicon-validation-copilot
 
 ## About the author
 
-**Syed Umair Shoaiby** — Post-Silicon Project Manager @ Cirrus Logic, pivoting into senior AI
-product management. [LinkedIn](https://www.linkedin.com/in/syed-umair-shoaiby/)
+**Syed Umair Shoaiby** — Senior Staff Program Manager @ Cirrus Logic, with ~14 years in
+semiconductors. [LinkedIn](https://www.linkedin.com/in/syed-umair-shoaiby/)
 
 > ⚠️ All sample data in this repo is **synthetic** and created for demonstration. Nothing here
 > contains proprietary or confidential information from any employer.
